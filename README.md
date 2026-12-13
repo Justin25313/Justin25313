@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Justin Kanig – Webdesign, Web-Apps, iOS, Automatisierung" />
+  <img src="./assets/header.svg" width="100%" alt="Justin Kanig – Ideen rein, Software raus" />
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="whoami: Ich baue Websites, Web-Apps und kleine Tools – schnell, schlicht und local-first." />
+  <img src="./assets/terminal.svg" width="100%" alt="whoami: Justin – baut Dinge, die er selbst benutzen will." />
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Stack: TypeScript, React, Astro, Node.js, Tailwind CSS, Supabase, Vercel, Swift, Python, C#, Unity, Git" />
+  <img src="./assets/stack.svg" width="100%" alt="Werkzeugkasten: TypeScript, React, Astro, Swift, Python, Git" />
 </p>
 
 <p align="center">

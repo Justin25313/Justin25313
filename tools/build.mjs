@@ -1,6 +1,6 @@
 // Erzeugt die animierten SVGs für das GitHub-Profil-README.
 // Aufruf: node tools/build.mjs  → schreibt nach assets/
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -127,12 +127,12 @@ function header() {
       <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.55;0.6;1" dur="${dur}s" begin="${begin}s" repeatCount="indefinite"/>
     </circle>`;
 
-  const sub = "Webdesign · Web-Apps · iOS · Automatisierung";
+  const sub = "Ideen rein · Software raus";
   const cw = 11.2;
   const t = typed({ id: "subclip", x: W / 2, y: 166, text: sub, cw, size: 19, fill: C.muted, begin: 1.1, speed: 0.045, anchor: "middle" });
   const cur = cursor({ x0: t.left, y: 166, cw, n: sub.length, size: 19, begin: 1.1, speed: 0.045 });
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Justin Kanig – Webdesign, Web-Apps, iOS, Automatisierung">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Justin Kanig – Ideen rein, Software raus">
   <title>Justin Kanig</title>
   <defs>
     <linearGradient id="nameGrad" gradientUnits="userSpaceOnUse" x1="-500" y1="0" x2="0" y2="0">
@@ -230,24 +230,15 @@ function terminal() {
   const size = 16, cw = 9.6, lh = 28, x = 34;
   const script = [
     { cmd: "whoami" },
-    { out: [[C.text, "Justin Kanig – ich baue Websites, Web-Apps und kleine Tools,"], [C.text, "am liebsten schnell, schlicht und local-first."]] },
-    { cmd: "cat jetzt.txt" },
-    {
-      out: [
-        [C.cyan, "→ ", C.text, "Websites für lokale Unternehmen (Astro, schnell & barrierearm)"],
-        [C.cyan, "→ ", C.text, "Web-Apps mit TypeScript, React und Supabase"],
-        [C.cyan, "→ ", C.text, "iOS-Apps in Swift, die ohne Cloud auskommen"],
-        [C.cyan, "→ ", C.text, "Automatisierung mit Python, wo Handarbeit nervt"],
-      ],
-    },
-    { cmd: "ls ~/projekte --public" },
-    { out: [[C.blue, "focus/   whoopraw/   noop/   justin25313.github.io/"]] },
+    { out: [[C.text, "Justin – baut Dinge, die er selbst benutzen will."]] },
+    { cmd: "status" },
+    { out: [[C.green, "● ", C.text, "kompiliert gerade die nächste Idee …"]] },
     { cmd: "" },
   ];
 
   const lineCount = script.reduce((n, s) => n + (s.out ? s.out.length : 1), 0);
   const top = 74;
-  const H = top + lineCount * lh + 26;
+  const H = top + lineCount * lh + 4;
 
   let body = "", defs = "", y = top, time = 0.6, idx = 0;
   const prompt = (yy) =>
@@ -281,7 +272,7 @@ function terminal() {
     }
   }
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Terminal: whoami – Justin Kanig, Websites, Web-Apps, iOS-Apps und Automatisierung">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Terminal: whoami – Justin baut Dinge, die er selbst benutzen will">
   <title>whoami</title>
   <defs>
     <linearGradient id="bar" x1="0" x2="0" y1="0" y2="1">
@@ -309,58 +300,84 @@ function terminal() {
 }
 
 // ================= STACK =================
+// Echte Logos von Simple Icons (CC0), siehe tools/icons/QUELLE.txt
+function iconPath(name) {
+  const svg = readFileSync(join(root, "tools", "icons", `${name}.svg`), "utf8");
+  return svg.match(/<path d="([^"]+)"/)[1];
+}
+
 function stack() {
   const W = 900;
   const items = [
-    ["TypeScript", "#3178c6"], ["React", "#61dafb"], ["Astro", "#ff5d01"], ["Node.js", "#5fa04e"],
-    ["Tailwind CSS", "#38bdf8"], ["Supabase", "#3ecf8e"], ["Vercel", "#e6efff"],
-    ["Swift", "#f05138"], ["Python", "#ffd43b"], ["C#", "#a179dc"], ["Unity", "#c9d4e4"], ["Git", "#f1502f"],
+    { label: "TypeScript", icon: "typescript", colors: ["#3178c6"] },
+    { label: "React", icon: "react", colors: ["#61dafb"] },
+    { label: "Astro", icon: "astro", colors: ["#ff5d01", "#bc52ee"] },
+    { label: "Swift", icon: "swift", colors: ["#ff8a3d", "#f05138"] },
+    { label: "Python", icon: "python", colors: ["#3776ab", "#ffd43b"] },
+    { label: "Git", icon: "git", colors: ["#f05032"] },
   ];
-  const size = 15, cw = 8.6, h = 38, gap = 12, padL = 34, padR = 18;
-  const rowsOut = [];
-  let row = [], rowW = 0;
-  for (const [label, color] of items) {
-    const w = padL + label.length * cw + padR;
-    if (rowW + w + (row.length ? gap : 0) > W - 60) { rowsOut.push({ row, rowW }); row = []; rowW = 0; }
-    rowW += w + (row.length ? gap : 0);
-    row.push({ label, color, w });
-  }
-  rowsOut.push({ row, rowW });
-
-  const top = 62;
-  const H = top + rowsOut.length * (h + 14) + 18;
-  let pills = "", i = 0;
+  const T = 104, gap = 26, top = 58, icon = 48;
+  const rowW = items.length * T + (items.length - 1) * gap;
+  const x0 = (W - rowW) / 2;
+  const H = top + T + 50;
+  const cy = top + T / 2;
   const n = items.length;
-  rowsOut.forEach(({ row, rowW }, r) => {
-    let x = (W - rowW) / 2;
-    const y = top + r * (h + 14);
-    for (const p of row) {
-      const d = f(0.15 + i * 0.07);
-      const wave = f(i * (3.6 / n));
-      pills += `
-    <g class="pill" style="animation-delay:${d}s">
-      <rect x="${f(x)}" y="${y}" width="${f(p.w)}" height="${h}" rx="${h / 2}" fill="#0f1a2c" stroke="${C.edge}"/>
-      <circle cx="${f(x + 19)}" cy="${y + h / 2}" r="5" fill="${p.color}"/>
-      <circle cx="${f(x + 19)}" cy="${y + h / 2}" r="5" fill="${p.color}" class="ping" style="animation-delay:${wave}s"/>
-      <text x="${f(x + padL)}" y="${y + h / 2 + 5}" font-family="${SANS}" font-size="${size}" font-weight="600" fill="${C.text}"
-            textLength="${f(p.label.length * cw)}" lengthAdjust="spacing">${esc(p.label)}</text>
-    </g>`;
-      x += p.w + gap;
-      i++;
+
+  let defs = "", tiles = "";
+  items.forEach((it, i) => {
+    const x = x0 + i * (T + gap);
+    const main = it.colors[it.colors.length - 1];
+    const fill = it.colors.length > 1 ? `url(#ig${i})` : it.colors[0];
+    if (it.colors.length > 1) {
+      defs += `<linearGradient id="ig${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${it.colors[0]}"/><stop offset="1" stop-color="${it.colors[1]}"/></linearGradient>`;
     }
+    defs += `<radialGradient id="rg${i}" cx="0.5" cy="0.45" r="0.6"><stop offset="0" stop-color="${main}" stop-opacity="0.35"/><stop offset="1" stop-color="${main}" stop-opacity="0"/></radialGradient>`;
+    const wave = f(i * (4.8 / n));
+    tiles += `
+  <g class="pop" style="animation-delay:${f(0.15 + i * 0.09)}s">
+    <g class="float" style="animation-delay:-${f(i * 0.55)}s">
+      <rect x="${f(x)}" y="${top}" width="${T}" height="${T}" rx="24" fill="#0d1626" stroke="${C.edge}" stroke-width="1.5"/>
+      <rect x="${f(x)}" y="${top}" width="${T}" height="${T}" rx="24" fill="url(#rg${i})" class="aura" style="animation-delay:${wave}s"/>
+      <rect x="${f(x)}" y="${top}" width="${T}" height="${T}" rx="24" fill="none" stroke="${main}" stroke-width="2"
+            pathLength="100" stroke-dasharray="16 84" stroke-linecap="round" filter="url(#soft)" opacity="0.9">
+        <animate attributeName="stroke-dashoffset" values="100;0" dur="4.8s" begin="-${wave}s" repeatCount="indefinite"/>
+      </rect>
+      <g transform="translate(${f(x + (T - icon) / 2)} ${f(top + (T - icon) / 2)}) scale(${f(icon / 24)})">
+        <path d="${iconPath(it.icon)}" fill="${fill}"/>
+      </g>
+    </g>
+    <text x="${f(x + T / 2)}" y="${top + T + 30}" text-anchor="middle" font-family="${MONO}" font-size="13" fill="${C.muted}" letter-spacing="1">${esc(it.label)}</text>
+  </g>`;
   });
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Stack: ${items.map((x) => x[0]).join(", ")}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Stack: ${items.map((x) => x.label).join(", ")}">
   <title>Stack</title>
+  <defs>
+    ${defs}
+    <linearGradient id="lineFade" x1="0" x2="1">
+      <stop offset="0" stop-color="${C.blue}" stop-opacity="0"/><stop offset="0.15" stop-color="${C.blue}" stop-opacity="0.35"/>
+      <stop offset="0.85" stop-color="${C.blue}" stop-opacity="0.35"/><stop offset="1" stop-color="${C.blue}" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
   <style>
-    .pill { animation: pop .6s cubic-bezier(.2,.9,.3,1.3) both; transform-box: fill-box; transform-origin: center; }
-    @keyframes pop { from { opacity: 0; transform: translateY(10px) scale(.92); } to { opacity: 1; transform: none; } }
-    .ping { transform-box: fill-box; transform-origin: center; animation: ping 3.6s ease-out infinite; opacity: 0; }
-    @keyframes ping { 0% { opacity: .7; transform: scale(1); } 22% { opacity: 0; transform: scale(2.8); } 100% { opacity: 0; transform: scale(2.8); } }
+    .pop { animation: pop .7s cubic-bezier(.2,.9,.3,1.25) both; }
+    @keyframes pop { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+    .float { animation: float 4.4s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    .aura { animation: aura 4.8s ease-in-out infinite; opacity: .25; }
+    @keyframes aura { 0%,100% { opacity: .25; } 20% { opacity: 1; } 45% { opacity: .25; } }
     ${reduced}
   </style>
-  <text x="${W / 2}" y="34" text-anchor="middle" font-family="${MONO}" font-size="14" fill="${C.muted}" letter-spacing="3">// WOMIT ICH BAUE</text>
-  ${pills}
+  <text x="${W / 2}" y="30" text-anchor="middle" font-family="${MONO}" font-size="14" fill="${C.muted}" letter-spacing="3">// WERKZEUGKASTEN</text>
+  <line x1="20" y1="${cy}" x2="${W - 20}" y2="${cy}" stroke="url(#lineFade)" stroke-width="1.5" stroke-dasharray="2 6"/>
+  <circle r="3" cy="${cy}" fill="${C.cyan}" filter="url(#soft)">
+    <animate attributeName="cx" values="20;${W - 20}" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  ${tiles}
 </svg>
 `;
 }
