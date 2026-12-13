@@ -86,7 +86,7 @@ function ekgPath(x0, x1, y, beats, scale = 1) {
 // ================= HEADER =================
 function header() {
   const W = 1200, H = 360;
-  const name = "Justin Kanig";
+  const name = "Justin";
 
   // Pixel-Raster
   const pitch = 21, cs = 16, rows = 6, cols = 51;
@@ -132,8 +132,8 @@ function header() {
   const t = typed({ id: "subclip", x: W / 2, y: 166, text: sub, cw, size: 19, fill: C.muted, begin: 1.1, speed: 0.045, anchor: "middle" });
   const cur = cursor({ x0: t.left, y: 166, cw, n: sub.length, size: 19, begin: 1.1, speed: 0.045 });
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Justin Kanig – Ideen rein, Software raus">
-  <title>Justin Kanig</title>
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Justin – Ideen rein, Software raus">
+  <title>Justin</title>
   <defs>
     <linearGradient id="nameGrad" gradientUnits="userSpaceOnUse" x1="-500" y1="0" x2="0" y2="0">
       <stop offset="0" stop-color="${C.text}"/>
@@ -213,7 +213,7 @@ function header() {
 
     <!-- Name + Untertitel -->
     <g class="name">
-      <text x="${W / 2}" y="118" text-anchor="middle" font-family="${SANS}" font-size="68" font-weight="800"
+      <text x="${W / 2}" y="118" text-anchor="middle" font-family="${SANS}" font-size="76" font-weight="800"
             letter-spacing="1" fill="url(#nameGrad)">${name}</text>
     </g>
     ${t.svg.replace(/<clipPath[\s\S]*?<\/clipPath>/, "")}
@@ -242,8 +242,8 @@ function terminal() {
 
   let body = "", defs = "", y = top, time = 0.6, idx = 0;
   const prompt = (yy) =>
-    `<text x="${x}" y="${yy}" font-family="${MONO}" font-size="${size}" xml:space="preserve"><tspan fill="${C.green}">justin</tspan><tspan fill="${C.dim}">@</tspan><tspan fill="${C.blue}">kanig</tspan><tspan fill="${C.dim}"> ~ $</tspan></text>`;
-  const promptW = "justin@kanig ~ $ ".length * cw;
+    `<text x="${x}" y="${yy}" font-family="${MONO}" font-size="${size}" xml:space="preserve"><tspan fill="${C.green}">justin</tspan><tspan fill="${C.dim}">@</tspan><tspan fill="${C.blue}">lab</tspan><tspan fill="${C.dim}"> ~ $</tspan></text>`;
+  const promptW = "justin@lab ~ $ ".length * cw;
 
   for (let i = 0; i < script.length; i++) {
     const s = script[i];
@@ -291,7 +291,7 @@ function terminal() {
     <rect width="${W}" height="40" fill="url(#bar)"/>
     <line x1="0" y1="40" x2="${W}" y2="40" stroke="${C.edge}"/>
     <circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
-    <text x="${W / 2}" y="25" text-anchor="middle" font-family="${MONO}" font-size="13" fill="${C.dim}">justin@kanig: ~</text>
+    <text x="${W / 2}" y="25" text-anchor="middle" font-family="${MONO}" font-size="13" fill="${C.dim}">justin@lab: ~</text>
     ${body}
   </g>
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="13.5" fill="none" stroke="${C.edge}" stroke-width="1.5"/>

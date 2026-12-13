@@ -8,9 +8,9 @@
       <stop offset="0" stop-color="#3b8cff" stop-opacity="0.10"/><stop offset="1" stop-color="#3b8cff" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="tcard"><rect width="900" height="218" rx="14"/></clipPath>
-    <clipPath id="c0"><rect x="197.2" y="58" height="24" width="0">
+    <clipPath id="c0"><rect x="178" y="58" height="24" width="0">
     <animate attributeName="width" values="0;9.6;19.2;28.8;38.4;48;57.6" dur="0.42s" begin="0.95s" calcMode="discrete" fill="freeze"/>
-  </rect></clipPath><clipPath id="c1"><rect x="197.2" y="114" height="24" width="0">
+  </rect></clipPath><clipPath id="c1"><rect x="178" y="114" height="24" width="0">
     <animate attributeName="width" values="0;9.6;19.2;28.8;38.4;48;57.6" dur="0.42s" begin="2.64s" calcMode="discrete" fill="freeze"/>
   </rect></clipPath>
   </defs>
@@ -21,27 +21,27 @@
     <rect width="900" height="40" fill="url(#bar)"/>
     <line x1="0" y1="40" x2="900" y2="40" stroke="#1a2840"/>
     <circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
-    <text x="450" y="25" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="13" fill="#4a5d7d">justin@kanig: ~</text>
-    <g opacity="0"><set attributeName="opacity" to="1" begin="0.6s" fill="freeze"/><text x="34" y="74" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#3fd68f">justin</tspan><tspan fill="#4a5d7d">@</tspan><tspan fill="#3b8cff">kanig</tspan><tspan fill="#4a5d7d"> ~ $</tspan></text></g>
-  <text x="197.2" y="74" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" font-weight="400" fill="#e6efff"
+    <text x="450" y="25" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="13" fill="#4a5d7d">justin@lab: ~</text>
+    <g opacity="0"><set attributeName="opacity" to="1" begin="0.6s" fill="freeze"/><text x="34" y="74" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#3fd68f">justin</tspan><tspan fill="#4a5d7d">@</tspan><tspan fill="#3b8cff">lab</tspan><tspan fill="#4a5d7d"> ~ $</tspan></text></g>
+  <text x="178" y="74" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" font-weight="400" fill="#e6efff"
         textLength="57.6" lengthAdjust="spacing" clip-path="url(#c0)" xml:space="preserve">whoami</text>
-  <rect x="197.2" y="60" width="9.12" height="18" fill="#3b8cff" visibility="hidden">
+  <rect x="178" y="60" width="9.12" height="18" fill="#3b8cff" visibility="hidden">
     <set attributeName="visibility" to="visible" begin="0.95s" fill="freeze"/>
-    <animate attributeName="x" values="197.2;206.8;216.4;226;235.6;245.2;254.8" dur="0.42s" begin="0.95s" calcMode="discrete" fill="freeze"/>
+    <animate attributeName="x" values="178;187.6;197.2;206.8;216.4;226;235.6" dur="0.42s" begin="0.95s" calcMode="discrete" fill="freeze"/>
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="1.37s" repeatCount="indefinite"/>
     <set attributeName="visibility" to="hidden" begin="1.72s" fill="freeze"/>
-  </rect><text x="34" y="102" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" opacity="0" xml:space="preserve"><tspan fill="#e6efff">Justin – baut Dinge, die er selbst benutzen will.</tspan><animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.82s" fill="freeze"/></text><g opacity="0"><set attributeName="opacity" to="1" begin="2.29s" fill="freeze"/><text x="34" y="130" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#3fd68f">justin</tspan><tspan fill="#4a5d7d">@</tspan><tspan fill="#3b8cff">kanig</tspan><tspan fill="#4a5d7d"> ~ $</tspan></text></g>
-  <text x="197.2" y="130" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" font-weight="400" fill="#e6efff"
+  </rect><text x="34" y="102" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" opacity="0" xml:space="preserve"><tspan fill="#e6efff">Justin – baut Dinge, die er selbst benutzen will.</tspan><animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.82s" fill="freeze"/></text><g opacity="0"><set attributeName="opacity" to="1" begin="2.29s" fill="freeze"/><text x="34" y="130" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#3fd68f">justin</tspan><tspan fill="#4a5d7d">@</tspan><tspan fill="#3b8cff">lab</tspan><tspan fill="#4a5d7d"> ~ $</tspan></text></g>
+  <text x="178" y="130" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" font-weight="400" fill="#e6efff"
         textLength="57.6" lengthAdjust="spacing" clip-path="url(#c1)" xml:space="preserve">status</text>
-  <rect x="197.2" y="116" width="9.12" height="18" fill="#3b8cff" visibility="hidden">
+  <rect x="178" y="116" width="9.12" height="18" fill="#3b8cff" visibility="hidden">
     <set attributeName="visibility" to="visible" begin="2.64s" fill="freeze"/>
-    <animate attributeName="x" values="197.2;206.8;216.4;226;235.6;245.2;254.8" dur="0.42s" begin="2.64s" calcMode="discrete" fill="freeze"/>
+    <animate attributeName="x" values="178;187.6;197.2;206.8;216.4;226;235.6" dur="0.42s" begin="2.64s" calcMode="discrete" fill="freeze"/>
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="3.06s" repeatCount="indefinite"/>
     <set attributeName="visibility" to="hidden" begin="3.41s" fill="freeze"/>
-  </rect><text x="34" y="158" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" opacity="0" xml:space="preserve"><tspan fill="#3fd68f">● </tspan><tspan fill="#e6efff">kompiliert gerade die nächste Idee …</tspan><animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.51s" fill="freeze"/></text><g opacity="0"><set attributeName="opacity" to="1" begin="3.98s" fill="freeze"/><text x="34" y="186" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#3fd68f">justin</tspan><tspan fill="#4a5d7d">@</tspan><tspan fill="#3b8cff">kanig</tspan><tspan fill="#4a5d7d"> ~ $</tspan></text></g>
-  <rect x="197.2" y="172" width="9.12" height="18" fill="#3b8cff" visibility="hidden">
+  </rect><text x="34" y="158" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" opacity="0" xml:space="preserve"><tspan fill="#3fd68f">● </tspan><tspan fill="#e6efff">kompiliert gerade die nächste Idee …</tspan><animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="3.51s" fill="freeze"/></text><g opacity="0"><set attributeName="opacity" to="1" begin="3.98s" fill="freeze"/><text x="34" y="186" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#3fd68f">justin</tspan><tspan fill="#4a5d7d">@</tspan><tspan fill="#3b8cff">lab</tspan><tspan fill="#4a5d7d"> ~ $</tspan></text></g>
+  <rect x="178" y="172" width="9.12" height="18" fill="#3b8cff" visibility="hidden">
     <set attributeName="visibility" to="visible" begin="4.08s" fill="freeze"/>
-    <animate attributeName="x" values="197.2" dur="0s" begin="4.08s" calcMode="discrete" fill="freeze"/>
+    <animate attributeName="x" values="178" dur="0s" begin="4.08s" calcMode="discrete" fill="freeze"/>
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="4.08s" repeatCount="indefinite"/>
   </rect>
   </g>
