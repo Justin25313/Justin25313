@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 70" width="900" height="70" role="img" aria-label="danke fürs vorbeischauen">
+  <defs>
+    <linearGradient id="dfade" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.2" stop-color="#fff"/>
+      <stop offset="0.8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="dm"><rect width="900" height="70" fill="url(#dfade)"/></mask>
+    <filter id="dg" x="-10%" y="-100%" width="120%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g mask="url(#dm)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 26 L420.6 26 q4.2 -5.04 8.4 0 L444.12 26 l1.68 3.36 l3.36 -32.76 l3.78 43.68 l2.94 -14.28 L464.28 26 q6.72 -9.24 14.28 0 L900 26" stroke="#3b8cff" stroke-opacity="0.25" stroke-width="1.5"/>
+    <path d="M0 26 L420.6 26 q4.2 -5.04 8.4 0 L444.12 26 l1.68 3.36 l3.36 -32.76 l3.78 43.68 l2.94 -14.28 L464.28 26 q6.72 -9.24 14.28 0 L900 26" pathLength="1000" stroke="#3b8cff" stroke-width="2.4" stroke-dasharray="140 1300" filter="url(#dg)">
+      <animate attributeName="stroke-dashoffset" values="140;-1160" dur="5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="450" y="62" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="13" fill="#7d93b5" letter-spacing="2">danke fürs vorbeischauen</text>
+</svg>

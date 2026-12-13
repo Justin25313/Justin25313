@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 408" width="900" height="408" role="img" aria-label="Terminal: whoami – Justin Kanig, Websites, Web-Apps, iOS-Apps und Automatisierung">
+  <title>whoami</title>
+  <defs>
+    <linearGradient id="bar" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#111b2e"/><stop offset="1" stop-color="#0c1424"/>
+    </linearGradient>
+    <radialGradient id="tglow" cx="0.15" cy="0" r="0.9">
+      <stop offset="0" stop-color="#3b8cff" stop-opacity="0.10"/><stop offset="1" stop-color="#3b8cff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tcard"><rect width="900" height="408" rx="14"/></clipPath>
+    <clipPath id="c0"><rect x="197.2" y="58" height="24" width="0">
+    <animate attributeName="width" values="0;9.6;19.2;28.8;38.4;48;57.6" dur="0.42s" begin="0.95s" calcMode="discrete" fill="freeze"/>
+  </rect></clipPath><clipPath id="c1"><rect x="197.2" y="142" height="24" width="0">
+    <animate attributeName="width" values="0;9.6;19.2;28.8;38.4;48;57.6;67.2;76.8;86.4;96;105.6;115.2;124.8" dur="0.91s" begin="2.76s" calcMode="discrete" fill="freeze"/>
+  </rect></clipPath><clipPath id="c2"><rect x="197.2" y="282" height="24" width="0">
+    <animate attributeName="width" values="0;9.6;19.2;28.8;38.4;48;57.6;67.2;76.8;86.4;96;105.6;115.2;124.8;134.4;144;153.6;163.2;172.8;182.4;192;201.6;211.2" dur="1.54s" begin="5.3s" calcMode="discrete" fill="freeze"/>
+  </rect></clipPath>
+  </defs>
+  <style>@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+  <g clip-path="url(#tcard)">
+    <rect width="900" height="408" fill="#0b1220"/>
+    <rect width="900" height="408" fill="url(#tglow)"/>
+    <rect width="900" height="40" fill="url(#bar)"/>
+    <line x1="0" y1="40" x2="900" y2="40" stroke="#1a2840"/>
+    <circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
+    <text x="450" y="25" text-anchor="middle" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="13" fill="#4a5d7d">justin@kanig: ~</text>
+    <g opacity="0"><set attributeName="opacity" to="1" begin="0.6s" fill="freeze"/><text x="34" y="74" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#3fd68f">justin</tspan><tspan fill="#4a5d7d">@</tspan><tspan fill="#3b8cff">kanig</tspan><tspan fill="#4a5d7d"> ~ $</tspan></text></g>
+  <text x="197.2" y="74" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" font-weight="400" fill="#e6efff"
+        textLength="57.6" lengthAdjust="spacing" clip-path="url(#c0)" xml:space="preserve">whoami</text>
+  <rect x="197.2" y="60" width="9.12" height="18" fill="#3b8cff" visibility="hidden">
+    <set attributeName="visibility" to="visible" begin="0.95s" fill="freeze"/>
+    <animate attributeName="x" values="197.2;206.8;216.4;226;235.6;245.2;254.8" dur="0.42s" begin="0.95s" calcMode="discrete" fill="freeze"/>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="1.37s" repeatCount="indefinite"/>
+    <set attributeName="visibility" to="hidden" begin="1.72s" fill="freeze"/>
+  </rect><text x="34" y="102" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" opacity="0" xml:space="preserve"><tspan fill="#e6efff">Justin Kanig – ich baue Websites, Web-Apps und kleine Tools,</tspan><animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.82s" fill="freeze"/></text><text x="34" y="130" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" opacity="0" xml:space="preserve"><tspan fill="#e6efff">am liebsten schnell, schlicht und local-first.</tspan><animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.94s" fill="freeze"/></text><g opacity="0"><set attributeName="opacity" to="1" begin="2.41s" fill="freeze"/><text x="34" y="158" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#3fd68f">justin</tspan><tspan fill="#4a5d7d">@</tspan><tspan fill="#3b8cff">kanig</tspan><tspan fill="#4a5d7d"> ~ $</tspan></text></g>
+  <text x="197.2" y="158" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" font-weight="400" fill="#e6efff"
+        textLength="124.8" lengthAdjust="spacing" clip-path="url(#c1)" xml:space="preserve">cat jetzt.txt</text>
+  <rect x="197.2" y="144" width="9.12" height="18" fill="#3b8cff" visibility="hidden">
+    <set attributeName="visibility" to="visible" begin="2.76s" fill="freeze"/>
+    <animate attributeName="x" values="197.2;206.8;216.4;226;235.6;245.2;254.8;264.4;274;283.6;293.2;302.8;312.4;322" dur="0.91s" begin="2.76s" calcMode="discrete" fill="freeze"/>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="3.67s" repeatCount="indefinite"/>
+    <set attributeName="visibility" to="hidden" begin="4.02s" fill="freeze"/>
+  </rect><text x="34" y="186" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" opacity="0" xml:space="preserve"><tspan fill="#7cc4ff">→ </tspan><tspan fill="#e6efff">Websites für lokale Unternehmen (Astro, schnell &amp; barrierearm)</tspan><animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.12s" fill="freeze"/></text><text x="34" y="214" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" opacity="0" xml:space="preserve"><tspan fill="#7cc4ff">→ </tspan><tspan fill="#e6efff">Web-Apps mit TypeScript, React und Supabase</tspan><animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.24s" fill="freeze"/></text><text x="34" y="242" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" opacity="0" xml:space="preserve"><tspan fill="#7cc4ff">→ </tspan><tspan fill="#e6efff">iOS-Apps in Swift, die ohne Cloud auskommen</tspan><animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.36s" fill="freeze"/></text><text x="34" y="270" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" opacity="0" xml:space="preserve"><tspan fill="#7cc4ff">→ </tspan><tspan fill="#e6efff">Automatisierung mit Python, wo Handarbeit nervt</tspan><animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.48s" fill="freeze"/></text><g opacity="0"><set attributeName="opacity" to="1" begin="4.95s" fill="freeze"/><text x="34" y="298" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#3fd68f">justin</tspan><tspan fill="#4a5d7d">@</tspan><tspan fill="#3b8cff">kanig</tspan><tspan fill="#4a5d7d"> ~ $</tspan></text></g>
+  <text x="197.2" y="298" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" font-weight="400" fill="#e6efff"
+        textLength="211.2" lengthAdjust="spacing" clip-path="url(#c2)" xml:space="preserve">ls ~/projekte --public</text>
+  <rect x="197.2" y="284" width="9.12" height="18" fill="#3b8cff" visibility="hidden">
+    <set attributeName="visibility" to="visible" begin="5.3s" fill="freeze"/>
+    <animate attributeName="x" values="197.2;206.8;216.4;226;235.6;245.2;254.8;264.4;274;283.6;293.2;302.8;312.4;322;331.6;341.2;350.8;360.4;370;379.6;389.2;398.8;408.4" dur="1.54s" begin="5.3s" calcMode="discrete" fill="freeze"/>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="6.84s" repeatCount="indefinite"/>
+    <set attributeName="visibility" to="hidden" begin="7.19s" fill="freeze"/>
+  </rect><text x="34" y="326" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" opacity="0" xml:space="preserve"><tspan fill="#3b8cff">focus/   whoopraw/   noop/   justin25313.github.io/</tspan><animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="7.29s" fill="freeze"/></text><g opacity="0"><set attributeName="opacity" to="1" begin="7.76s" fill="freeze"/><text x="34" y="354" font-family="'SF Mono', 'Cascadia Code', Consolas, 'JetBrains Mono', Menlo, monospace" font-size="16" xml:space="preserve"><tspan fill="#3fd68f">justin</tspan><tspan fill="#4a5d7d">@</tspan><tspan fill="#3b8cff">kanig</tspan><tspan fill="#4a5d7d"> ~ $</tspan></text></g>
+  <rect x="197.2" y="340" width="9.12" height="18" fill="#3b8cff" visibility="hidden">
+    <set attributeName="visibility" to="visible" begin="7.86s" fill="freeze"/>
+    <animate attributeName="x" values="197.2" dur="0s" begin="7.86s" calcMode="discrete" fill="freeze"/>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" begin="7.86s" repeatCount="indefinite"/>
+  </rect>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="406.5" rx="13.5" fill="none" stroke="#1a2840" stroke-width="1.5"/>
+</svg>
