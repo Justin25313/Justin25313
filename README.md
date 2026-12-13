@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="./assets/header.svg?v=3" width="100%" alt="Justin – Ideen rein, Software raus" />
+  <img src="./assets/header.svg?v=4" width="100%" alt="Justin – Ideen rein, Software raus" />
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg?v=3" width="100%" alt="whoami: Justin – baut Dinge, die er selbst benutzen will." />
+  <img src="./assets/terminal.svg?v=4" width="100%" alt="whoami: Justin – baut Dinge, die er selbst benutzen will." />
 </p>
 
 <p align="center">
-  <img src="./assets/divider.svg?v=3" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=4" width="100%" alt="" />
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg?v=3" width="100%" alt="Werkzeugkasten: TypeScript, React, Astro, Swift, Python, Git" />
+  <img src="./assets/stack.svg?v=4" width="100%" alt="Werkzeugkasten: TypeScript, React, Astro, Swift, Python, Git" />
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg?v=3" width="100%" alt="Danke fürs Vorbeischauen" />
+  <img src="./assets/footer.svg?v=4" width="100%" alt="Danke fürs Vorbeischauen" />
 </p>

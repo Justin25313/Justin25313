@@ -338,10 +338,6 @@ function stack() {
     <g class="float" style="animation-delay:-${f(i * 0.55)}s">
       <rect x="${f(x)}" y="${top}" width="${T}" height="${T}" rx="24" fill="#0d1626" stroke="${C.edge}" stroke-width="1.5"/>
       <rect x="${f(x)}" y="${top}" width="${T}" height="${T}" rx="24" fill="url(#rg${i})" class="aura" style="animation-delay:${wave}s"/>
-      <rect x="${f(x)}" y="${top}" width="${T}" height="${T}" rx="24" fill="none" stroke="${main}" stroke-width="2"
-            pathLength="100" stroke-dasharray="16 84" stroke-linecap="round" filter="url(#soft)" opacity="0.9">
-        <animate attributeName="stroke-dashoffset" values="100;0" dur="4.8s" begin="-${wave}s" repeatCount="indefinite"/>
-      </rect>
       <g transform="translate(${f(x + (T - icon) / 2)} ${f(top + (T - icon) / 2)}) scale(${f(icon / 24)})">
         <path d="${iconPath(it.icon)}" fill="${fill}"/>
       </g>
@@ -367,8 +363,8 @@ function stack() {
     @keyframes pop { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
     .float { animation: float 4.4s ease-in-out infinite; }
     @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
-    .aura { animation: aura 4.8s ease-in-out infinite; opacity: .25; }
-    @keyframes aura { 0%,100% { opacity: .25; } 20% { opacity: 1; } 45% { opacity: .25; } }
+    .aura { animation: aura 4.8s ease-in-out infinite; opacity: .15; }
+    @keyframes aura { 0%,100% { opacity: .15; } 20% { opacity: .55; } 45% { opacity: .15; } }
     ${reduced}
   </style>
   <text x="${W / 2}" y="30" text-anchor="middle" font-family="${MONO}" font-size="14" fill="${C.muted}" letter-spacing="3">// WERKZEUGKASTEN</text>
